@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Kos-Thita/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kos-Thita/LeetCode/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Kos-Thita/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Kos-Thita/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Kos-Thita/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kos-Thita/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Kos-Thita/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kos-Thita/LeetCode/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Kos-Thita/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Kos-Thita/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Kos-Thita/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Kos-Thita/LeetCode/tree/master/0242-valid-anagram) |
@@ -102,7 +104,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Kos-Thita/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kos-Thita/LeetCode/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Kos-Thita/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Kos-Thita/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kos-Thita/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Kos-Thita/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Kos-Thita/LeetCode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Kos-Thita/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
