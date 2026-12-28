@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Kos-Thita/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/Kos-Thita/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0973-k-closest-points-to-origin](https://github.com/Kos-Thita/LeetCode/tree/master/0973-k-closest-points-to-origin) |
+| [3842-toggle-light-bulbs](https://github.com/Kos-Thita/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Kos-Thita/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0973-k-closest-points-to-origin](https://github.com/Kos-Thita/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Kos-Thita/LeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [3842-toggle-light-bulbs](https://github.com/Kos-Thita/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Kos-Thita/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Kos-Thita/LeetCode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Kos-Thita/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/Kos-Thita/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -118,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kos-Thita/LeetCode/tree/master/0075-sort-colors) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Kos-Thita/LeetCode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
